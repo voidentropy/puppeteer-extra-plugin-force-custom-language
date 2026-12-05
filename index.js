@@ -113,7 +113,7 @@ class ForceCustomLanguagePlugin extends PuppeteerExtraPlugin {
 			try {
 				//await ctx.clearPermissionOverrides();
 				await ctx.overridePermissions(_url, ['geolocation']);
-			} catch(e) {
+			} catch {
 				this.debug(`Cannot overridePermission on this site: ${_url}`);
 			}
 		}
